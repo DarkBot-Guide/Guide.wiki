@@ -1,6 +1,6 @@
 # Welcome to the DarkBot Guide Wiki!
 
-### We will show you here how to add custom language and as well as maintain whole update process.
+**We will show you here how to add custom language and as well as maintain whole update process.**
 
 ## 1. Required apps
 
@@ -42,4 +42,4 @@
 
 ![](https://i2.paste.pics/cd27650b2cc29b3148633b636dde3482.png)
 
-# As I found out - ALL files must be the same name but with a different language, otherwise the darkbot guide will be dropped down or you will see PAGE NOT FOUND.
+**As I found out - ALL files must be the same name but with a different language, otherwise the darkbot guide will be dropped down or you will see PAGE NOT FOUND.**
