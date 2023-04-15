@@ -18,9 +18,15 @@
 
 ![Fork #2](https://i2.paste.pics/b829732d77057d5ffd502e69d120607b.png)
 
-3. Open it in Github Desktop and then Open in Visual Studio
+3. Open it in Github Desktop
 
 ![Fork #2](https://i2.paste.pics/1694c9b99b340f2c10488aff6fe54ffe.png)
+
+4. Click *Open in Visual Studio*
+
+**Here click first option.**
+
+![](https://i2.paste.pics/588a894d38483fde5bef2433ab9e59af.png)
 
 ## 3. Adding different language to Guide
 
@@ -43,3 +49,9 @@
 ![](https://i2.paste.pics/cd27650b2cc29b3148633b636dde3482.png)
 
 **As I found out - ALL files must be the same name but with a different language, otherwise the darkbot guide will be dropped down or you will see PAGE NOT FOUND.**
+
+## 4. Pull Request
+
+**When you're done, check this website how to pull request.**
+
+https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request
